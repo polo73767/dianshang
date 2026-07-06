@@ -1,0 +1,20 @@
+{
+  "version": "demo-2026-07",
+  "description": "虚拟 Demo 历史复核案例，仅用于功能演示。",
+  "cases": [
+    {
+      "category": "电子个护",
+      "keyword": "卷发棒",
+      "decision": "需复核",
+      "reason": "带电商品，需要确认插头规格、温控说明、物流渠道和本地认证。",
+      "safeTitleAdvice": "标题保留用途和规格，避免绝对安全、医用、品牌词。"
+    },
+    {
+      "category": "美发造型",
+      "keyword": "发泥",
+      "decision": "可草稿",
+      "reason": "普通美发造型类，重点复核气味、定型效果、成分描述和夸大功效词。",
+      "safeTitleAdvice": "突出哑光、蓬松、定型等卖点，避免治疗、医用、品牌暗示。"
+    }
+  ]
+}

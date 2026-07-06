@@ -1,0 +1,18 @@
+{
+  "version": "demo-2026-07",
+  "description": "虚拟 Demo 报关资料，仅用于功能演示，不可直接申报。",
+  "items": [
+    {
+      "category": "美发造型",
+      "declareName": "hair styling product",
+      "hsCandidate": "3305.90",
+      "note": "候选编码，真实申报需人工确认成分、用途和目的国规则。"
+    },
+    {
+      "category": "电子个护",
+      "declareName": "electric hair styling tool",
+      "hsCandidate": "8516.32",
+      "note": "候选编码，真实申报需确认电压、插头、电池和认证要求。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version": "demo-2026-07",
+  "description": "虚拟 Demo 订单数据，仅用于功能演示。",
+  "orders": [
+    {
+      "id": "TT-SEA-24001",
+      "market": "TH",
+      "sku": "",
+      "title": "待绑定选品订单",
+      "qty": 2,
+      "weight": 0.18,
+      "value": 9.8,
+      "status": "paid"
+    },
+    {
+      "id": "CSV-IMPORT-0001",
+      "market": "MY",
+      "sku": "",
+      "title": "CSV 导入订单",
+      "qty": 1,
+      "weight": 0.42,
+      "value": 16.3,
+      "status": "csv-import"
+    }
+  ]
+}
